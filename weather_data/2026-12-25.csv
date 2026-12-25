@@ -1,0 +1,13 @@
+﻿Timestamp,City,Country,Latitude,Longitude,Temp_C,Temp_F,FeelsLike_C,FeelsLike_F,Humidity_%,Wind_kmh,Wind_Dir,Wind_Deg,Rain_mm,UV_Index,Pressure_hPa,CloudCover_%,Visibility_km,Condition,WMO_Code
+2026-12-25 04:42:04,New York,United States,40.7128,-74.006,15,59.0,13,55.4,95,19,SW,218,0.1,0,998,100,12.9,Light Drizzle,51
+2026-12-25 04:42:04,London,United Kingdom,51.5074,-0.1278,13,55.4,11,51.8,84,15,WSW,249,0.0,0,1021,90,20.6,Overcast,3
+2026-12-25 04:42:04,Tokyo,Japan,35.6762,139.6503,6,42.8,4,39.2,97,5,N,351,0.3,0,1003,67,2.6,Heavy Drizzle,55
+2026-12-25 04:42:04,Sydney,Australia,-33.8688,151.2093,18,64.4,16,60.8,87,29,S,177,0.25,4,1000,100,2.6,Thunderstorm,95
+2026-12-25 04:42:04,Dubai,UAE,25.2048,55.2708,16,60.8,16,60.8,60,4,SE,128,0.0,1,1022,0,29.3,Clear Sky,0
+2026-12-25 04:42:04,Paris,France,48.8566,2.3522,11,51.8,10,50.0,88,6,WSW,237,0.0,0,1024,96,19.4,Overcast,3
+2026-12-25 04:42:04,Singapore,Singapore,1.3521,103.8198,30,86.0,34,93.2,74,10,NE,37,0.05,6,1007,100,14.9,Light Drizzle,51
+2026-12-25 04:42:04,Los Angeles,United States,34.0522,-118.2437,11,51.8,7,44.6,33,9,NNW,345,0.0,0,1009,100,59.8,Overcast,3
+2026-12-25 04:42:04,Mumbai,India,19.076,72.8777,26,78.8,27,80.6,51,4,N,353,0.0,3,1016,74,12.6,Partly Cloudy,2
+2026-12-25 04:42:04,Cairo,Egypt,30.0444,31.2357,16,60.8,16,60.8,60,1,WSW,252,0.0,0,1014,52,26.6,Partly Cloudy,2
+2026-12-25 04:42:04,Sao Paulo,Brazil,-23.5505,-46.6333,26,78.8,29,84.2,73,4,NE,49,0.0,0,930,18,29.4,Clear Sky,0
+2026-12-25 04:42:04,Moscow,Russia,55.7558,37.6173,-2,28.4,-5,23.0,92,6,SE,137,0.0,0,1010,100,10.4,Light Snow,71
